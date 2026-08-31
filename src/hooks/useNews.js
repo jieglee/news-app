@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { ApiError } from "../services/apiclient.js";
+import { ApiError } from "../services/apiClient";
 import { fetchNews } from "../services/newsService";
 
 export function useNews({ query = "" } = {}) {
